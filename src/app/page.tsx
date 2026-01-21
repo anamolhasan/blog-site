@@ -1,3 +1,4 @@
+import FeaturedSliderSection from "@/components/sections/home/FeaturedSliderSection";
 import HomeContentsSection from "@/components/sections/home/HomeContentsSection";
 import { getHomePageData } from "@/lib/data";
 
@@ -29,6 +30,9 @@ export default async function Home() {
           />
         )
        }
+      {
+        sliderArticles.length > 0 && <FeaturedSliderSection articles={sliderArticles}/>
+      }
    </div>
   );
 }

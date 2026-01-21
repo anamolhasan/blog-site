@@ -5,8 +5,16 @@ import Link from 'next/link'
 import ArticleCardSecondary from './ArticleCardSecondary'
 import TrendingArticleItem from './TrendingArticleItem'
 import { FaArrowRight } from 'react-icons/fa'
+import { IArticle } from '@/models/Article'
 
-const HomeContentsSection = ({editorPicksPrimary,editorPicksSecondary,trendingArticles}) => {
+
+interface HomeContentsSectionProps {
+   editorPicksPrimary?:IArticle;
+   editorPicksSecondary:IArticle[];
+   trendingArticles:IArticle[];
+}
+
+const HomeContentsSection = ({editorPicksPrimary,editorPicksSecondary,trendingArticles}:HomeContentsSectionProps) => {
   return (
     <section className='py-12 bg-white text-gray-800'>
         <div className='flex flex-col md:flex-row -mx-4'>

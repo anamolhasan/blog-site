@@ -1,4 +1,4 @@
-export type ArticleDisplaySection = 'editorPickPrimary' | 'editorPickSecondary' | 'trending' | 'slider' | 'mostRecent' | 'mostRecentGrid' | 'gridAndAds';
+export type ArticleDisplaySection = 'editorPickPrimary' | 'editorPickSecondary' | 'trending' | 'slider' | 'mostRecent' | 'mostRecentGrid' | 'gridAndAds' | 'popular';
 
 
 export interface ArticleMeta {

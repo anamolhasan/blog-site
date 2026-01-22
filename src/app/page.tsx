@@ -1,5 +1,7 @@
 import FeaturedSliderSection from "@/components/sections/home/FeaturedSliderSection";
+import GridAndAds from "@/components/sections/home/GridAndAds";
 import HomeContentsSection from "@/components/sections/home/HomeContentsSection";
+import MostResentSection from "@/components/sections/home/MostResentSection";
 import { getHomePageData } from "@/lib/data";
 
 
@@ -32,6 +34,20 @@ export default async function Home() {
        }
       {
         sliderArticles.length > 0 && <FeaturedSliderSection articles={sliderArticles}/>
+      }
+      {
+        gridArticles.length > 0 && <GridAndAds articles={gridArticles}/>
+      }
+      {
+        mostRecentArticles.length > 0 && 
+        allMostRecentGridArticles.length > 0 && 
+          (
+          <MostResentSection
+            mostRecentArticles={mostRecentArticles}
+            allMostRecentGridArticles={allMostRecentGridArticles}
+            popularArticles={popularArticles}
+          />
+        )
       }
    </div>
   );

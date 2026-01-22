@@ -1,7 +1,7 @@
 import { Article, ArticleMeta } from "@/types/article";
 import mongoose, { Document, Model, Schema } from "mongoose";
 
-export interface IArticle extends Omit<Article,'_id'>,Document {
+export interface IArticle extends Omit<Article, '_id'>, Document {
     _id: string;
     meta: ArticleMeta;
 }
